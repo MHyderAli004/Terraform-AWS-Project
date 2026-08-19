@@ -1,0 +1,16 @@
+# Exclude local .terraform directories (where binaries live)
+**/.terraform/*
+
+# Exclude state files (they contain sensitive keys/secrets)
+*.tfstate
+*.tfstate.*
+
+# Exclude variable/secrets files
+*.tfvars
+*.tfvars.json
+
+# Terraform provider binaries
+.terraform
+
+terraform.tfstate.backup
+.terraform.lock.hcl
